@@ -29,3 +29,8 @@ Overall, the design could use some domain modeling to assist with the state of t
    Helper endpoint to mine the contents of a single post
 4. Migrate data `/cron/migrate`
    Used to update data in datastore when mining algorithms change/improve
+
+## Updating GO versions
+
+See https://github.com/bign8/chive-show/pull/57 for all the fun places that need to be updated when updating go versions.
+Would be nice to have this happen auto-magically every 6 months when a new "minor" version of go is released.
